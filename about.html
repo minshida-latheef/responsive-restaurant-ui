@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Spice & Ember</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="logo">Spice & Ember</div>
+    <nav id="nav-links" class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="home.html#menu">Menu</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active-link">Contact</a>
+      <a href="home.html#reserve" class="btn-nav">Book a Table</a>
+    </nav>
+    <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Menu">☰</button>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-header">
+    <h1>Get in Touch</h1>
+    <p>Questions, private dining inquiries, or feedback—we’d love to hear from you.</p>
+  </section>
+
+  <!-- Contact Details & Form Section -->
+  <section class="section">
+    <div class="contact-container">
+      
+      <!-- Left Column: Info Cards -->
+      <div class="contact-info">
+        <div class="info-card">
+          <h3>Visit Us</h3>
+          <p>124 Culinary Avenue, MG Road<br>Kerala, India</p>
+        </div>
+
+        <div class="info-card">
+          <h3>Opening Hours</h3>
+          <p><strong>Mon – Fri:</strong> 12:00 PM – 11:00 PM</p>
+          <p><strong>Sat – Sun:</strong> 11:30 AM – 11:30 PM</p>
+        </div>
+
+        <div class="info-card">
+          <h3>Direct Contact</h3>
+          <p><strong>Phone:</strong> +91 98765 43210</p>
+          <p><strong>Email:</strong> hello@spiceandember.in</p>
+        </div>
+      </div>
+
+      <!-- Right Column: Message Form -->
+      <div class="contact-form-box">
+        <h2 class="section-title left">Send a Message</h2>
+        <form id="contact-form" class="contact-form">
+          <input type="text" id="contact-name" placeholder="Your Name" required>
+          <input type="email" id="contact-email" placeholder="Your Email" required>
+          <select id="contact-subject" required>
+            <option value="" disabled selected>Select Inquiry Type</option>
+            <option value="General Inquiry">General Inquiry</option>
+            <option value="Private Event / Catering">Private Event / Catering</option>
+            <option value="Feedback">Dining Feedback</option>
+          </select>
+          <textarea id="contact-message" rows="5" placeholder="Write your message here..." required></textarea>
+          <button type="submit" class="btn btn-primary full-width">Send Message</button>
+          <p id="contact-status" class="form-message"></p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Location Banner / Map Placeholder -->
+  <section class="section bg-light">
+    <div class="inner-container">
+      <h2 class="section-title">Find Us</h2>
+      <div class="map-box">
+        <p><strong>Spice & Ember Flagship Dining Room</strong></p>
+        <p>124 Culinary Avenue, MG Road (Valet parking available at main entrance)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>124 Culinary Avenue, MG Road | Open Daily: 12:00 PM – 11:00 PM</p>
+    <p>&copy; 2026 Spice & Ember Restaurant. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

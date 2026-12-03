@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spice & Ember | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="logo">Spice & Ember</div>
+    <nav id="nav-links" class="nav-links">
+      <a href="home.html" class="active-link">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="about.html">About</a>
+      <a href="#reserve" class="btn-nav">Book a Table</a>
+    </nav>
+    <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Menu">☰</button>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Authentic Flavors, Modern Craft</h1>
+      <p>Experience coastal spices, wood-fired specialties, and handcrafted desserts.</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#reserve" class="btn btn-outline">Reserve Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Menu Section -->
+  <section id="menu" class="section">
+    <h2 class="section-title">Our Signature Menu</h2>
+    
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="starters">Starters</button>
+      <button class="filter-btn" data-category="mains">Main Course</button>
+      <button class="filter-btn" data-category="desserts">Desserts</button>
+    </div>
+
+    <div id="menu-grid" class="menu-grid">
+      <!-- Populated dynamically via script.js -->
+    </div>
+  </section>
+
+  <!-- Brief About Teaser -->
+  <section class="section bg-light">
+    <div class="about-container">
+      <div class="about-text">
+        <h2 class="section-title left">Crafted Over Open Flame</h2>
+        <p>Every dish at Spice & Ember starts with whole, hand-roasted spices, daily coastal catches, and locally harvested produce.</p>
+        <a href="about.html" class="btn btn-primary" style="display: inline-block; margin-top: 0.5rem;">Read Our Full Story</a>
+      </div>
+      <div class="about-stats">
+        <div class="stat-box">
+          <h3>15+</h3>
+          <p>Years of Culinary Craft</p>
+        </div>
+        <div class="stat-box">
+          <h3>4.9 ★</h3>
+          <p>Guest Rating</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Table Reservation Section -->
+  <section id="reserve" class="section">
+    <h2 class="section-title">Book a Table</h2>
+    <form id="reservation-form" class="reserve-form">
+      <div class="form-row">
+        <input type="text" id="guest-name" placeholder="Full Name" required>
+        <input type="tel" id="guest-phone" placeholder="Phone Number" required>
+      </div>
+      <div class="form-row">
+        <input type="date" id="res-date" required>
+        <input type="time" id="res-time" required>
+        <select id="guest-count" required>
+          <option value="2">2 Guests</option>
+          <option value="4">4 Guests</option>
+          <option value="6">6 Guests</option>
+          <option value="8">8+ Guests</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary full-width">Confirm Reservation</button>
+      <p id="form-message" class="form-message"></p>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>124 Culinary Avenue, MG Road | Open Daily: 12:00 PM – 11:00 PM</p>
+    <p>&copy; 2026 Spice & Ember Restaurant. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
