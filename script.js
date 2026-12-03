@@ -107,3 +107,17 @@ reserveForm.addEventListener("submit", (e) => {
   formMessage.textContent = `Thank you, ${name}! Your table for ${guests} on ${date} at ${time} is reserved.`;
   reserveForm.reset();
 });
+// Contact Form Handling (Runs only on contact.html)
+const contactForm = document.getElementById("contact-form");
+const contactStatus = document.getElementById("contact-status");
+
+if (contactForm) {
+  contactForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const senderName = document.getElementById("contact-name").value;
+    const subject = document.getElementById("contact-subject").value;
+
+    contactStatus.textContent = `Thanks, ${senderName}! We have received your "${subject}" message and will reply shortly.`;
+    contactForm.reset();
+  });
+}
